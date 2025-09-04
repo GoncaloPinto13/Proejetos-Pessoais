@@ -1,57 +1,50 @@
-Here is the translation of the provided text into English:
+# To-Do List - Projeto de Prática
 
-To-Do List - Practice Project
-A simple and modern web application for managing daily tasks, created with HTML, CSS, and pure JavaScript (Vanilla JS).
+Uma aplicação web simples e moderna para gestão de tarefas diárias, criada com HTML, CSS e JavaScript puro (Vanilla JS).
 
 <img width="993" height="943" alt="image" src="https://github.com/user-attachments/assets/03159521-c07b-41fd-a428-c96901580c99" />
 
-About the Project
-This project was developed as a practical exercise to deepen and apply knowledge in front-end development. The goal was to build a functional to-do list application with a modern design, focusing on good coding practices, semantic structure, and user experience.
+---
 
-The application functions as a "daily to-do list," where tasks are automatically cleared each new day, encouraging a productive start to the day.
+## Sobre o Projeto
 
-Features
-Add new tasks: Clean interface for entering new tasks.
+Este projeto foi desenvolvido como um exercício prático para aprofundar e aplicar conhecimentos em desenvolvimento front-end. O objetivo era construir uma aplicação de lista de tarefas funcional e com um design moderno, focando em boas práticas de código, estrutura semântica e experiência do utilizador.
 
-Mark tasks as completed: Immediate visual feedback for finished tasks.
+A aplicação funciona como uma "daily to-do list", onde as tarefas são automaticamente limpas a cada novo dia, incentivando um começo de dia produtivo.
 
-Remove tasks individually: Easy list management.
+## Funcionalidades (Features)
 
-Data Persistence: Tasks are saved in the browser's localStorage and are not lost when the page is reloaded.
+- **Adicionar novas tarefas**: Interface limpa para inserir novas tarefas.
+- **Marcar tarefas como concluídas**: Feedback visual imediato para tarefas finalizadas.
+- **Remover tarefas individualmente**: Gestão fácil da lista.
+- **Persistência de Dados**: As tarefas são guardadas no `localStorage` do navegador e não se perdem ao recarregar a página.
+- **Reset Diário Automático**: A lista é limpa automaticamente na primeira visita de um novo dia.
+- **Design Moderno e Responsivo**: Interface agradável e adaptada para diferentes tamanhos de ecrã.
+- **Animações Suaves**: Efeitos visuais ao adicionar e remover tarefas para uma experiência mais fluida.
 
-Automatic Daily Reset: The list is automatically cleared on the first visit of a new day.
+## Tecnologias Utilizadas
 
-Modern and Responsive Design: A pleasant interface adapted for different screen sizes.
+- **HTML5**: Estrutura semântica (`<main>`, `<header>`, `<section>`) para melhor acessibilidade e SEO.
+- **CSS3**: Estilização moderna com Flexbox, Variáveis CSS para um tema consistente e animações com `@keyframes`.
+- **JavaScript (Vanilla JS)**: Toda a lógica da aplicação, manipulação do DOM e gestão de estado.
+- **Font Awesome**: Para os ícones da interface.
 
-Smooth Animations: Visual effects when adding and removing tasks for a more fluid experience.
+## Conceitos Praticados
 
-Technologies Used
-HTML5: Semantic structure (<main>, <header>, <section>) for better accessibility and SEO.
+Durante o desenvolvimento deste projeto, foram praticados os seguintes conceitos:
 
-CSS3: Modern styling with Flexbox, CSS Variables for a consistent theme, and animations with @keyframes.
+- **Manipulação do DOM**: Criação, adição e remoção de elementos de forma dinâmica.
+- **Gestão de Eventos**: Utilização de `addEventListener` para interatividade (`submit`, `click`, `change`).
+- **Armazenamento Local**: Uso do `localStorage` para persistência de dados no lado do cliente.
+- **Estrutura de Dados**: Manipulação de arrays de objetos para gerir o estado das tarefas.
+- **CSS Moderno**: Implementação de um layout responsivo, uso de variáveis e animações.
+- **Acessibilidade (a11y)**: Uso de HTML semântico e atributos ARIA para melhorar a experiência com leitores de ecrã.
 
-JavaScript (Vanilla JS): All application logic, DOM manipulation, and state management.
+## Como Executar
 
-Font Awesome: For the interface icons.
+1. Clone este repositório para a sua máquina local.
+2. Abra o ficheiro `index.html` no seu navegador de preferência.
 
-Concepts Practiced
-During the development of this project, the following concepts were practiced:
+---
 
-DOM Manipulation: Dynamically creating, adding, and removing elements.
-
-Event Handling: Using addEventListener for interactivity (submit, click, change).
-
-Local Storage: Using localStorage for client-side data persistence.
-
-Data Structures: Manipulating arrays of objects to manage the state of the tasks.
-
-Modern CSS: Implementing a responsive layout, using variables, and animations.
-
-Accessibility (a11y): Using semantic HTML and ARIA attributes to improve the experience with screen readers.
-
-How to Run
-Clone this repository to your local machine.
-
-Open the index.html file in your preferred browser.
-
-Developed by Gonçalo Pinto.
+Desenvolvido por **Gonçalo Pinto**.
