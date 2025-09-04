@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="title">To Do List</h1>
+    </header>
+
+    <main id="container">
+        <form id="task-form">
+            <div class="task-input-wrapper">
+                <label for="taskInput" class="sr-only">Add a new task</label>
+                <input type="text" id="taskInput" placeholder="Add a new task...">
+                <button type="submit" id="addTaskButton" aria-label="Add Task"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </form>
+        <section aria-labelledby="task-list-heading">
+            <h2 id="task-list-heading" class="sr-only">Task List</h2>
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2025 | Developed by <a href="https://github.com/GoncaloPinto13" target="_blank" rel="noopener noreferrer">Gonçalo Pinto</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
