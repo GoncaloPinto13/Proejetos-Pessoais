@@ -2,7 +2,7 @@
 
 Uma aplicação web simples e moderna para gestão de tarefas diárias, criada com HTML, CSS e JavaScript puro (Vanilla JS).
 
-_(Nota: Substitua o link acima por um screenshot real da sua aplicação)_
+<img width="993" height="943" alt="image" src="https://github.com/user-attachments/assets/03159521-c07b-41fd-a428-c96901580c99" />
 
 ---
 
